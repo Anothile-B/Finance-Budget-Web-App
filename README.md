@@ -1,16 +1,40 @@
-# React + Vite
+# MoneyWise - Finance Budget App 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
+# Project Overview
+The Finance Budget App is a responsive and interactive web application that allows users to monitor their financial activity. It provides real-time insights into spending, helping users stay within their monthly budget. Its a modern React-based web application to help users track expenses and manage budgets as well as help visualize spending habits.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Features
+- Dashboard overview of budget, total spent, and remaining balance
+- Add new expenses with category, date, and description
+- Visual reports using charts (Pie & Bar charts)
+- Detailed breakdown of spending by category
+- Track transactions over time
+- Clean, modern UI with responsive design
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Technologies Used
+- React.js : Front-end framework
+- CSS3 : Styling and layout
+- JavaScript (ES6+) : Logic and interactivity
+- Recharts : Data visualization (Pie & Bar charts)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Key Components
+- Dashboard View – Displays budget summary and recent expenses
+- Expense Form – Allows users to add new expenses
+- Reports View – Visualizes spending using charts
+- Charts – Pie chart for category distribution and bar chart for breakdown
+
+---
+
+# Future Improvements
+- User authentication (login/signup)
+- Save data using a database (Firebase or backend API)
+- Mobile-first improvements
+- Advanced analytics and filters
+- Export reports (PDF/CSV)
